@@ -1,5 +1,29 @@
 # Changelog
 
+## v0.2.0 (December 2026)
+
+Adds the Geometry Linter.
+
+### Added
+
+- Geometry Linter with 33 checks across integrity, angles, alignment, curves, corner radii, spacing, stroke thickness, proportions, grid and lockup.
+- Inspection profiles that choose which checks run and with which tolerances.
+- Findings grouped by what they share, so one underlying issue is not reported many times.
+- Stable result ids, so a finding keeps its identity between inspections and can be acknowledged.
+- A coverage statement that says what an inspection could and could not evaluate.
+- Review view for designers and Debug view with full measurement detail.
+- Findings highlighted on the artwork.
+
+### Changed
+
+- Strokes are measured as their painted outlines, not their center lines.
+- An inspection whose results are inconclusive is reported as incomplete.
+
+### Known limitations
+
+- Some SVG features are not supported yet.
+- Not every geometric difference can be evaluated automatically.
+
 ## v0.1.0 (December 2026)
 
 The first development milestone. It covers geometry, measurement and inspection.
