@@ -10,7 +10,7 @@
 
 When a logo feels slightly off, the cause is often an angle, a gap or a corner radius that is hard to see. MARGO measures the artwork and points out what is worth a second look. Design decisions stay with the designer.
 
-![Inspection results for the MARGO logo](assets/screenshots/inspect.png)
+![The designer workspace with a numbered finding on the MARGO logo](assets/screenshots/inspect.png)
 
 ## What it does
 
@@ -23,7 +23,7 @@ When a logo feels slightly off, the cause is often an angle, a gap or a corner r
 
 MARGO treats a measured difference and a design mistake as different things. Uneven spacing, asymmetry and optical adjustments can all be intentional.
 
-![Construction view with clear space, spacing and alignment guides](assets/screenshots/construction.png)
+![Clear space and alignment guides on the MARGO logo](assets/screenshots/construction.png)
 
 ## Status
 
