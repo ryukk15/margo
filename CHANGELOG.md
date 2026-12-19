@@ -1,5 +1,22 @@
 # Changelog
 
+## v0.3.0 (December 2026)
+
+Makes what MARGO already does easier to understand. The measurements are unchanged.
+
+### Added
+
+- A canvas-first designer workspace. It runs a default inspection automatically, with no settings to configure.
+- Numbered finding markers on the artwork, and a short inspection panel that shows more detail on request.
+- Tray, Loupe and Proof layouts for reviewing findings.
+- Findings, Grid, Guides, Clear space and Construction toggles.
+- Keyboard navigation: the arrow keys step through findings and Escape clears the selection.
+- A separate Debug workspace with every inspection setting and the full report.
+
+### Changed
+
+- Both workspaces share the file library, reports and acknowledgements. A finding marked intentional in one is marked in the other.
+
 ## v0.2.0 (December 2026)
 
 Adds the Geometry Linter.
