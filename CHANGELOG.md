@@ -1,5 +1,56 @@
 # Changelog
 
+## v0.5.0 (December 2026)
+
+Adds in-app documentation and a new workspace design. The checks are unchanged.
+
+### Added
+
+- Documentation inside the app: how to use MARGO, the design principles behind it, and the rule and calculation behind each check.
+- A link from each finding's details to the page that explains how it is measured.
+
+### Changed
+
+- A new look for the designer workspace. Blue marks what is selected and orange marks findings.
+- Finding cards show their category, and their crops show the measured values.
+
+## v0.4.2 (December 2026)
+
+Decides what is worth a designer's attention.
+
+### Added
+
+- One outcome for each problem: recommended change, worth reviewing or supported variation.
+- Specific recommendations, such as changing one corner radius to match the others. They appear only when most matching parts agree and no known exception fits.
+- Accept, ignore or choose another value. Every decision can be undone.
+
+### Changed
+
+- Findings that describe one problem are one card.
+- Very small differences appear only in the Debug workspace.
+
+### Known limitations
+
+- Recommended changes have not been proven on a wide set of real logos yet.
+- MARGO does not edit the SVG. Accepted changes are saved as a list.
+
+## v0.4.1 (December 2026)
+
+### Added
+
+- An explanation of the design principle behind a finding, with its sources.
+
+## v0.4.0 (December 2026)
+
+Adds design knowledge to the measurements.
+
+### Added
+
+- A library of design principles collected from published sources.
+- Target values based on the pattern in the artwork.
+- Known exceptions, such as nested corners and overshoot.
+- An overshoot check for round and pointed shapes.
+
 ## v0.3.0 (December 2026)
 
 Makes what MARGO already does easier to understand. The measurements are unchanged.
